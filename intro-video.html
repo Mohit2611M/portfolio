@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Intro Video — Who I Am & What I Can Do | CIAR Designs</title>
+    <meta name="description" content="Watch the CIAR Designs introduction reel explaining video podcast editing, thumbnails, and creative posters." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" />
+    <link rel="icon" type="image/png" href="assets/images/brand/ciar-favicon.png" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav id="mainNavbar" class="navbar navbar-expand-lg fixed-top navbar-custom py-3">
+      <div class="container">
+        <a class="brand-mark" href="index.html"><img src="assets/images/brand/ciar-logo-header.png" alt="CIAR Designs — Branding, Design, Content" class="brand-logo-img" /></a>
+        <button class="navbar-toggler border-secondary-subtle" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="intro-video.html">Intro Video</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About Me</a></li>
+            <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="inquiry.html">Inquiry</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-2">
+            <a href="https://wa.me/917987749433?text=Hi%20CIAR%20Designs!%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm px-3 py-2 d-inline-flex align-items-center gap-2">
+              <i class="bi bi-whatsapp"></i><span>WhatsApp</span>
+            </a>
+            <a href="inquiry.html" class="btn btn-accent btn-sm px-3 py-2">Hire Me</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="page-header-pad section-pad">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <div class="video-shell" id="introVideoShell">
+              <video id="introNativeVideo" class="d-none" preload="metadata" controls playsinline poster="assets/images/about/creator-studio.webp">
+                <source src="assets/videos/intro-video.mp4" type="video/mp4" />
+              </video>
+              <canvas id="introReelCanvas" width="1280" height="720" class="w-100 h-100"></canvas>
+              <div class="video-demo-overlay" id="introVideoOverlay">
+                <button type="button" id="playIntroBtn" class="big-play-btn mb-3" aria-label="Play introduction video">
+                  <i class="bi bi-play-fill"></i>
+                </button>
+                <h2 class="h4 fw-bold mb-1">Meet CIAR Designs — Intro Reel</h2>
+                <p class="text-muted-custom small mb-0">Click Play to watch who I am, my editing style &amp; what I can create for you.</p>
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-3">
+              <div class="d-flex align-items-center gap-2">
+                <button type="button" id="toggleReelBtn" class="btn btn-sm btn-outline-soft py-1 px-3"><i class="bi bi-play-fill me-1"></i>Play / Pause</button>
+                <button type="button" id="restartReelBtn" class="btn btn-sm btn-outline-soft py-1 px-3"><i class="bi bi-arrow-counterclockwise me-1"></i>Restart</button>
+              </div>
+              <small class="text-muted-custom" id="videoSourceHint">
+                <i class="bi bi-info-circle me-1 text-accent"></i>Playing interactive preview &mdash; drop <code>assets/videos/intro-video.mp4</code> to replace anytime.
+              </small>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="eyebrow-pill mb-2"><span class="eyebrow-dot"></span><span>Video Introduction</span></div>
+            <h1 class="display-5 fw-bold mb-3">Who I Am &amp; What I Can Do</h1>
+            <p class="text-muted-custom mb-4">
+              In this quick showcase, I walk you through how I transform raw podcast recordings into
+              binge-worthy episodes, design thumbnails people actually click, and build bold posters
+              for events and creator brands.
+            </p>
+            <div class="d-flex flex-column gap-3 mb-4">
+              <div class="chapter-pill">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <span class="fw-bold"><i class="bi bi-person-badge me-2 text-accent"></i>01. Who I Am</span>
+                  <span class="badge badge-apple-neutral">Creator &amp; Editor</span>
+                </div>
+                <p class="text-muted-custom small mb-0">Independent video editor &amp; graphic designer behind CIAR Designs, obsessed with clean storytelling.</p>
+              </div>
+              <div class="chapter-pill">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <span class="fw-bold"><i class="bi bi-broadcast me-2 text-accent"></i>02. Podcast &amp; Video Editing</span>
+                  <span class="badge badge-apple-neutral">Long + Short Form</span>
+                </div>
+                <p class="text-muted-custom small mb-0">Multi-cam syncing, studio voice clarity, kinetic captions, B-roll, and viral Reels/Shorts cuts.</p>
+              </div>
+              <div class="chapter-pill">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <span class="fw-bold"><i class="bi bi-layers-fill me-2 text-accent"></i>03. Thumbnails &amp; Posters</span>
+                  <span class="badge badge-apple-neutral">Click &amp; Print</span>
+                </div>
+                <p class="text-muted-custom small mb-0">High-contrast YouTube packaging and creative posters tailored to grow your audience and brand.</p>
+              </div>
+            </div>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="portfolio.html" class="btn btn-accent">See Portfolio Work</a>
+              <a href="inquiry.html" class="btn btn-outline-soft">Start a Project</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer-custom">
+      <div class="container">
+        <div class="row align-items-center gy-3">
+          <div class="col-md-5 text-center text-md-start">
+            <a href="index.html" class="footer-logo-badge text-decoration-none"><img src="assets/images/brand/ciar-logo-header.png" alt="CIAR Designs" class="footer-logo-img" /></a>
+            <span class="text-muted-custom small ms-2">&copy; <span id="currentYear"></span> &bull; Video, Thumbnails &amp; Posters</span>
+          </div>
+          <div class="col-md-7 d-flex flex-wrap justify-content-center justify-content-md-end gap-3 small">
+            <a href="portfolio.html" class="text-muted-custom text-decoration-none">Portfolio</a>
+            <a href="intro-video.html" class="text-muted-custom text-decoration-none">Intro Video</a>
+            <a href="about.html" class="text-muted-custom text-decoration-none">About Me</a>
+            <a href="services.html" class="text-muted-custom text-decoration-none">Services</a>
+            <a href="inquiry.html" class="text-muted-custom text-decoration-none">Inquiry</a>
+            <a href="mailto:ciardesigns1@gmail.com" class="text-muted-custom text-decoration-none">Email</a>
+            <a href="https://wa.me/917987749433" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none fw-semibold">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <a href="https://wa.me/917987749433?text=Hi%20CIAR%20Designs!%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Message on WhatsApp 7987749433">
+      <i class="bi bi-whatsapp fs-5"></i><span>Chat on WhatsApp</span>
+    </a>
+
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script defer src="js/main.js"></script>
+  </body>
+</html>

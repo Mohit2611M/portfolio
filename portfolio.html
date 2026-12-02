@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio — CIAR Designs</title>
+    <meta name="description" content="Browse video podcast edits, thumbnails, and creative posters by CIAR Designs." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link rel="preconnect" href="https://mir-s3-cdn-cf.behance.net" crossorigin />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" />
+    <link rel="icon" type="image/png" href="assets/images/brand/ciar-favicon.png" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav id="mainNavbar" class="navbar navbar-expand-lg fixed-top navbar-custom py-3">
+      <div class="container">
+        <a class="brand-mark" href="index.html"><img src="assets/images/brand/ciar-logo-header.png" alt="CIAR Designs — Branding, Design, Content" class="brand-logo-img" /></a>
+        <button class="navbar-toggler border-secondary-subtle" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="portfolio.html">Portfolio</a></li>
+            <li class="nav-item"><a class="nav-link" href="intro-video.html">Intro Video</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About Me</a></li>
+            <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="inquiry.html">Inquiry</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-2">
+            <a href="https://wa.me/917987749433?text=Hi%20CIAR%20Designs!%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm px-3 py-2 d-inline-flex align-items-center gap-2">
+              <i class="bi bi-whatsapp"></i><span>WhatsApp</span>
+            </a>
+            <a href="inquiry.html" class="btn btn-accent btn-sm px-3 py-2">Hire Me</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="page-header-pad section-pad">
+      <div class="container">
+        <div class="row align-items-end g-4 mb-5">
+          <div class="col-lg-6">
+            <div class="eyebrow-pill mb-2"><span class="eyebrow-dot"></span><span>Featured Work</span></div>
+            <h1 class="display-5 fw-bold mb-2">A little creativity can make a big difference.</h1>
+            <p class="text-muted-custom mb-0">Take a look at some of the videos, thumbnails, and creative projects I&rsquo;ve worked on. Every project is an opportunity to tell a better story, create something memorable, and make an impact.</p>
+          </div>
+          <div class="col-lg-6 d-lg-flex justify-content-lg-end">
+            <div class="filter-bar" role="group" aria-label="Portfolio categories">
+              <button type="button" class="filter-btn active" data-filter="all">All Work</button>
+              <button type="button" class="filter-btn" data-filter="podcast">Video &amp; Podcasts</button>
+              <button type="button" class="filter-btn" data-filter="thumbnail">Thumbnails</button>
+              <button type="button" class="filter-btn" data-filter="graphic">Graphic Design</button>
+              <button type="button" class="filter-btn" data-filter="newspaper">Newspaper Ads</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4" id="portfolioGrid">
+          <!-- Podcast Video Thumbnails Slide Showcase (7 Real Thumbnails) -->
+          <div class="col-12 portfolio-item" data-category="thumbnail">
+            <div class="thumbnail-slider-card">
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+                <div>
+                  <span class="eyebrow-pill mb-2"><span class="eyebrow-dot"></span><span>Podcast Thumbnails</span></span>
+                  <h2 class="h3 fw-bold mb-0">Podcast Video Thumbnail Showcase</h2>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                  <span class="badge badge-apple-neutral px-3 py-2" id="thumbSlideCounter">1 / 7</span>
+                  <span class="small text-muted-custom d-none d-sm-inline">Click slide to zoom</span>
+                </div>
+              </div>
+
+              <div id="thumbnailCarousel" class="carousel slide thumb-carousel" data-bs-ride="carousel" data-bs-interval="4200">
+                <div class="carousel-inner rounded-4 overflow-hidden border">
+                  <!-- Slide 1 -->
+                  <div class="carousel-item active">
+                    <div
+                      class="thumb-slide-stage thumbnail-slide-trigger"
+                      tabindex="0"
+                      role="button"
+                      data-title="Sustainable Tea with Shreya — This Changes Christmas Forever (Kameron Waters)"
+                      data-category-label="Podcast Video Thumbnail"
+                      data-service="YouTube Thumbnail Design"
+                      data-image="assets/images/thumbnails/thumb-stws-christmas.jpg"
+                      data-description="Dual-host podcast thumbnail for Sustainable Tea with Shreya featuring Kameron Waters, clean subject cutouts, archival backdrop blend, and high-contrast yellow/white title hierarchy."
+                      data-deliverables="1280x720 YouTube Master, Clean Cutouts, Custom Title Styling"
+                    >
+                      <img src="assets/images/thumbnails/thumb-stws-christmas.jpg" alt="Sustainable Tea with Shreya podcast thumbnail featuring Kameron Waters" />
+                    </div>
+                  </div>
+
+                  <!-- Slide 2 -->
+                  <div class="carousel-item">
+                    <div
+                      class="thumb-slide-stage thumbnail-slide-trigger"
+                      tabindex="0"
+                      role="button"
+                      data-title="Sustainable Tea with Shreya — Why Do We All Have Empathy Fatigue?"
+                      data-category-label="Podcast Video Thumbnail"
+                      data-service="YouTube Thumbnail Design"
+                      data-image="assets/images/thumbnails/thumb-stws-empathy.jpg"
+                      data-description="Three-person roundtable podcast thumbnail balancing three crisp speaker cutouts, branded STWS tea-tag logo, and clean thematic farm backdrop."
+                      data-deliverables="1280x720 YouTube Master, Multi-Guest Composition, Brand Consistency"
+                    >
+                      <img decoding="async" src="assets/images/thumbnails/thumb-stws-empathy.jpg" alt="Why Do We All Have Empathy Fatigue podcast thumbnail" loading="lazy" />
+                    </div>
+                  </div>
+
+                  <!-- Slide 3 -->
+                  <div class="carousel-item">
+                    <div
+                      class="thumb-slide-stage thumbnail-slide-trigger"
+                      tabindex="0"
+                      role="button"
+                      data-title="Green Sharks — From Rs. 400/Month to a 980 Crore Listed SME Company"
+                      data-category-label="Podcast Video Thumbnail"
+                      data-service="YouTube Thumbnail Design"
+                      data-image="assets/images/thumbnails/thumb-greensharks-980cr.jpg"
+                      data-description="High-impact business podcast thumbnail for Green Sharks highlighting bold numeric hooks (Rs. 400 to 980 Crores) with crisp contrast card framing."
+                      data-deliverables="1280x720 YouTube Master, High-CTR Typography, Host & Guest Retouch"
+                    >
+                      <img decoding="async" src="assets/images/thumbnails/thumb-greensharks-980cr.jpg" alt="Green Sharks 980 Crores business podcast thumbnail" loading="lazy" />
+                    </div>
+                  </div>
+
+                  <!-- Slide 4 -->
+                  <div class="carousel-item">
+                    <div
+                      class="thumb-slide-stage thumbnail-slide-trigger"
+                      tabindex="0"
+                      role="button"
+                      data-title="Green Sharks x Rudra Ecovation — Recycling 88 Lakh Bottles Daily"
+                      data-category-label="Podcast Video Thumbnail"
+                      data-service="YouTube Thumbnail Design"
+                      data-image="assets/images/thumbnails/thumb-greensharks-rudra.jpg"
+                      data-description="Dynamic angled typography block paired with guest branding (Rudra Ecovation) and yellow rim highlights for instant feed visibility."
+                      data-deliverables="1280x720 YouTube Master, Brand Logo Integration, Color Grading"
+                    >
+                      <img decoding="async" src="assets/images/thumbnails/thumb-greensharks-rudra.jpg" alt="Green Sharks Rudra Ecovation 88 Lakh Bottles podcast thumbnail" loading="lazy" />
+                    </div>
+                  </div>
+
+                  <!-- Slide 5 -->
+                  <div class="carousel-item">
+                    <div
+                      class="thumb-slide-stage thumbnail-slide-trigger"
+                      tabindex="0"
+                      role="button"
+                      data-title="Green Sharks x Marvel Decor — ₹50 Cr Selling Blinds"
+                      data-category-label="Podcast Video Thumbnail"
+                      data-service="YouTube Thumbnail Design"
+                      data-image="assets/images/thumbnails/thumb-greensharks-marvel.jpg"
+                      data-description="Radial spotlight business story thumbnail for Green Sharks &amp; Marvel Decor Ltd., engineered for maximum mobile click-through rate."
+                      data-deliverables="1280x720 YouTube Master, SpotlightFX &amp; Cutouts, Mobile-Tested Text"
+                    >
+                      <img decoding="async" src="assets/images/thumbnails/thumb-greensharks-marvel.jpg" alt="Green Sharks Marvel Decor 50 Cr podcast thumbnail" loading="lazy" />
+                    </div>
+                  </div>
+
+                  <!-- Slide 6 -->
+                  <div class="carousel-item">
+                    <div
+                      class="thumb-slide-stage thumbnail-slide-trigger"
+                      tabindex="0"
+                      role="button"
+                      data-title="Green Sharks x Batliboi — Building Machines That Build Industries"
+                      data-category-label="Podcast Video Thumbnail"
+                      data-service="YouTube Thumbnail Design"
+                      data-image="assets/images/thumbnails/thumb-greensharks-batliboi.jpg"
+                      data-description="Industrial storytelling thumbnail for Green Sharks x Batliboi combining factory backdrop depth with bold yellow/white headline blocks."
+                      data-deliverables="1280x720 YouTube Master, Industrial Backdrop Composite, Rim Glow"
+                    >
+                      <img decoding="async" src="assets/images/thumbnails/thumb-greensharks-batliboi.jpg" alt="Green Sharks Batliboi Building Machines podcast thumbnail" loading="lazy" />
+                    </div>
+                  </div>
+
+                  <!-- Slide 7 -->
+                  <div class="carousel-item">
+                    <div
+                      class="thumb-slide-stage thumbnail-slide-trigger"
+                      tabindex="0"
+                      role="button"
+                      data-title="Sustainable Tea with Shreya — Genelia Deshmukh (Vegetarian Diet)"
+                      data-category-label="Podcast Video Thumbnail"
+                      data-service="YouTube Thumbnail Design"
+                      data-image="assets/images/thumbnails/thumb-stws-genelia.jpg"
+                      data-description="Celebrity podcast thumbnail featuring Genelia Deshmukh with clean social-style verified header card and vibrant food centerpiece."
+                      data-deliverables="1280x720 YouTube Master, Social Card Overlay, Subject Retouching"
+                    >
+                      <img decoding="async" src="assets/images/thumbnails/thumb-stws-genelia.jpg" alt="Sustainable Tea with Shreya Genelia Deshmukh podcast thumbnail" loading="lazy" />
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Prev / Next Carousel Controls -->
+                <button class="carousel-control-prev thumb-ctrl" type="button" data-bs-target="#thumbnailCarousel" data-bs-slide="prev" aria-label="Previous thumbnail">
+                  <span class="thumb-ctrl-icon"><i class="bi bi-chevron-left"></i></span>
+                </button>
+                <button class="carousel-control-next thumb-ctrl" type="button" data-bs-target="#thumbnailCarousel" data-bs-slide="next" aria-label="Next thumbnail">
+                  <span class="thumb-ctrl-icon"><i class="bi bi-chevron-right"></i></span>
+                </button>
+              </div>
+
+              <!-- Active Slide Info Bar -->
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-3 px-1">
+                <div class="fw-semibold small text-dark" id="activeThumbCaption">
+                  Sustainable Tea with Shreya — This Changes Christmas Forever (Kameron Waters)
+                </div>
+                <button type="button" id="zoomActiveThumbBtn" class="btn btn-sm btn-outline-soft py-1 px-3">
+                  <i class="bi bi-arrows-fullscreen me-1"></i>View Full Size
+                </button>
+              </div>
+
+              <!-- Clickable Mini Thumbnail Strip (All 7) -->
+              <div class="thumb-strip mt-3" role="tablist" aria-label="Select thumbnail slide">
+                <button type="button" class="thumb-strip-btn active" data-bs-target="#thumbnailCarousel" data-bs-slide-to="0" aria-label="Slide 1">
+                  <img src="assets/images/thumbnails/thumb-stws-christmas.jpg" alt="Slide 1 preview" />
+                </button>
+                <button type="button" class="thumb-strip-btn" data-bs-target="#thumbnailCarousel" data-bs-slide-to="1" aria-label="Slide 2">
+                  <img src="assets/images/thumbnails/thumb-stws-empathy.jpg" alt="Slide 2 preview" />
+                </button>
+                <button type="button" class="thumb-strip-btn" data-bs-target="#thumbnailCarousel" data-bs-slide-to="2" aria-label="Slide 3">
+                  <img src="assets/images/thumbnails/thumb-greensharks-980cr.jpg" alt="Slide 3 preview" />
+                </button>
+                <button type="button" class="thumb-strip-btn" data-bs-target="#thumbnailCarousel" data-bs-slide-to="3" aria-label="Slide 4">
+                  <img src="assets/images/thumbnails/thumb-greensharks-rudra.jpg" alt="Slide 4 preview" />
+                </button>
+                <button type="button" class="thumb-strip-btn" data-bs-target="#thumbnailCarousel" data-bs-slide-to="4" aria-label="Slide 5">
+                  <img src="assets/images/thumbnails/thumb-greensharks-marvel.jpg" alt="Slide 5 preview" />
+                </button>
+                <button type="button" class="thumb-strip-btn" data-bs-target="#thumbnailCarousel" data-bs-slide-to="5" aria-label="Slide 6">
+                  <img src="assets/images/thumbnails/thumb-greensharks-batliboi.jpg" alt="Slide 6 preview" />
+                </button>
+                <button type="button" class="thumb-strip-btn" data-bs-target="#thumbnailCarousel" data-bs-slide-to="6" aria-label="Slide 7">
+                  <img src="assets/images/thumbnails/thumb-stws-genelia.jpg" alt="Slide 7 preview" />
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Video & Podcast Editing Card 1 -->
+          <div class="col-md-6 col-lg-6 portfolio-item" data-category="podcast">
+            <article class="portfolio-card" tabindex="0" data-title="Founders Unfiltered — Video Podcast Edit" data-category-label="Video &amp; Podcast Editing" data-service="Video &amp; Podcast Editing" data-image="assets/images/podcasts/podcast-edit-1.jpg" data-video="" data-description="Full 45-minute multi-cam podcast episode edit with synced dual audio mastering, warm cinema color grade, lower-third speaker titles, and 5 vertical highlight reels." data-deliverables="4K Master Episode, Color Grade, Noise Reduction, 5 Vertical Reels">
+              <div class="portfolio-thumb">
+                <img decoding="async" src="assets/images/podcasts/podcast-edit-1.jpg" alt="Founders Unfiltered multi-cam video podcast edit" loading="lazy" />
+                <div class="portfolio-overlay">
+                  <span class="media-type-pill"><i class="bi bi-mic-fill me-1 text-accent"></i>Podcast Edit</span>
+                  <span class="play-chip" aria-hidden="true"><i class="bi bi-play-fill fs-5"></i></span>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <h2 class="h5 fw-bold mb-1">Founders Unfiltered Podcast</h2>
+                <p class="text-muted-custom small mb-0">Multi-cam switching, crisp dialogue mix, dynamic hooks, and short-form social clips.</p>
+                <div class="portfolio-tags"><span class="tag-chip">Multi-Cam</span><span class="tag-chip">Audio Mix</span><span class="tag-chip">Reels</span></div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Video & Podcast Editing Card 2 -->
+          <div class="col-md-6 col-lg-6 portfolio-item" data-category="podcast">
+            <article class="portfolio-card" tabindex="0" data-title="Creator Desk — Long-Form &amp; Shorts Workflow" data-category-label="Video &amp; Podcast Editing" data-service="Video &amp; Podcast Editing" data-image="assets/images/about/creator-studio.webp" data-video="" data-description="End-to-end post-production pipeline combining clean timeline pacing, motion graphics callouts, B-roll storytelling, and synced podcast show packaging." data-deliverables="16:9 Episode Edit, Motion Callouts, Subtitles &amp; Shorts">
+              <div class="portfolio-thumb">
+                <img decoding="async" src="assets/images/about/creator-studio.webp" alt="Video editing timeline and creative studio production" loading="lazy" />
+                <div class="portfolio-overlay">
+                  <span class="media-type-pill"><i class="bi bi-film me-1 text-accent"></i>Video Edit</span>
+                  <span class="play-chip" aria-hidden="true"><i class="bi bi-play-fill fs-5"></i></span>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <h2 class="h5 fw-bold mb-1">Creator Show Packaging</h2>
+                <p class="text-muted-custom small mb-0">Retention-focused cuts, animated captions, sound design risers, and clean color grading.</p>
+                <div class="portfolio-tags"><span class="tag-chip">Pacing</span><span class="tag-chip">Motion SFX</span><span class="tag-chip">Color Grade</span></div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Graphic Design: International Brand Campaign — Velvex (14 Slides, 3D Spade-Card Deck) -->
+          <div class="col-12 portfolio-item" data-category="graphic">
+            <div class="thumbnail-slider-card">
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-4">
+                <div>
+                  <span class="eyebrow-pill mb-2"><span class="eyebrow-dot"></span><span>Graphic Design &bull; International Brand Campaign</span></span>
+                  <h2 class="h3 fw-bold mb-1">Velvex Lubricants — 360&deg; Brand Campaign &amp; 3D Activations</h2>
+                  <p class="text-muted-custom small mb-0">
+                    Click the card to spin through all 14 slides: campaign brief, key visuals, 3D exhibition booths &amp; van branding.
+                  </p>
+                </div>
+                <span class="badge badge-apple-neutral px-3 py-2" id="velvexDeckCounter">&spades; 1 / 14</span>
+              </div>
+
+              <div class="row align-items-center g-4 g-lg-5">
+                <div class="col-lg-6 d-flex justify-content-center">
+                  <div class="spade-deck-wrap spade-deck-wide">
+                    <div class="spade-deck-back back-3" aria-hidden="true"></div>
+                    <div class="spade-deck-back back-2" aria-hidden="true"></div>
+                    <div class="spade-deck-back back-1" aria-hidden="true"></div>
+
+                    <div
+                      id="velvexSpadeCard"
+                      class="spade-card"
+                      tabindex="0"
+                      role="button"
+                      aria-label="Click to rotate card and view next Velvex campaign slide"
+                    >
+                      <span class="spade-pip pip-top" aria-hidden="true">&spades;</span>
+                      <img
+                        id="velvexCardImg"
+                        src="assets/images/velvex/velvex-01-campaign.webp"
+                        alt="Velvex German Technology Lubricants and AdBlue Our Campaign"
+                      />
+                      <div class="spade-card-footer">
+                        <span class="media-type-pill" id="velvexCardBadge">Our Campaign</span>
+                        <span class="spade-click-hint"><i class="bi bi-arrow-repeat me-1"></i>Click to Spin</span>
+                      </div>
+                      <span class="spade-pip pip-bottom" aria-hidden="true">&spades;</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-6">
+                  <div class="small text-uppercase fw-bold text-accent mb-1" id="velvexCardCategory">
+                    International Brand Campaign
+                  </div>
+                  <h3 class="h3 fw-bold mb-2" id="velvexCardTitle">
+                    Velvex — German Technology Lubricants &amp; AdBlue Campaign
+                  </h3>
+                  <p class="text-muted-custom mb-3" id="velvexCardDesc">
+                    360-degree brand campaign for Nandan Petrochem Ltd (Velvex), uniting automotive key visuals, #FluidTechnology storytelling, and 3D event activations.
+                  </p>
+
+                  <div class="p-3 rounded-3 mb-4" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);">
+                    <div class="small text-uppercase text-muted-custom fw-bold mb-1">Deliverables</div>
+                    <div class="small fw-medium" id="velvexCardDeliverables">
+                      Campaign Strategy Deck, Multi-Vehicle Key Visuals, 3D Exhibition Stall &amp; Van Branding
+                    </div>
+                  </div>
+
+                  <div class="d-flex flex-wrap align-items-center gap-2 mb-4">
+                    <button type="button" id="prevVelvexCardBtn" class="btn btn-outline-soft btn-sm px-3 py-2">
+                      <i class="bi bi-chevron-left me-1"></i>Prev Card
+                    </button>
+                    <button type="button" id="nextVelvexCardBtn" class="btn btn-accent btn-sm px-4 py-2">
+                      <i class="bi bi-arrow-repeat me-1"></i>Spin Next Card
+                    </button>
+                    <button type="button" id="zoomVelvexCardBtn" class="btn btn-outline-soft btn-sm px-3 py-2">
+                      <i class="bi bi-arrows-fullscreen me-1"></i>See Full Size
+                    </button>
+                  </div>
+
+                  <div class="small text-muted-custom fw-semibold mb-2">Quick Jump (14 Slides):</div>
+                  <div class="d-flex flex-wrap gap-2" id="velvexFlavorPills"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Graphic Design: Interactive 3D Spade-Card Deck (12 Product & Promo Creatives) -->
+          <div class="col-12 portfolio-item" data-category="graphic">
+            <div class="thumbnail-slider-card">
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-4">
+                <div>
+                  <span class="eyebrow-pill mb-2"><span class="eyebrow-dot"></span><span>Graphic Design &bull; Product &amp; Promotion</span></span>
+                  <h2 class="h3 fw-bold mb-1">Product Design &amp; Promotion — The Cocoa Boutique</h2>
+                  <p class="text-muted-custom small mb-0">Click the card to flip &amp; rotate through all 12 packaging and promotional creatives.</p>
+                </div>
+                <span class="badge badge-apple-neutral px-3 py-2" id="productDeckCounter">♠ 1 / 12</span>
+              </div>
+
+              <div class="row align-items-center g-4 g-lg-5">
+                <!-- Left: 3D Stacked Spade Card Deck -->
+                <div class="col-lg-5 d-flex justify-content-center">
+                  <div class="spade-deck-wrap">
+                    <div class="spade-deck-back back-3" aria-hidden="true"></div>
+                    <div class="spade-deck-back back-2" aria-hidden="true"></div>
+                    <div class="spade-deck-back back-1" aria-hidden="true"></div>
+
+                    <div
+                      id="productSpadeCard"
+                      class="spade-card"
+                      tabindex="0"
+                      role="button"
+                      aria-label="Click to rotate card and view next product design"
+                    >
+                      <span class="spade-pip pip-top" aria-hidden="true">&spades;</span>
+                      <img
+                        id="productCardImg"
+                        src="assets/images/products/cocoa-collection-lineup.webp"
+                        alt="The Cocoa Boutique Gourmet Dragee Collection Lineup"
+                      />
+                      <div class="spade-card-footer">
+                        <span class="media-type-pill" id="productCardBadge">Collection Lineup</span>
+                        <span class="spade-click-hint"><i class="bi bi-arrow-repeat me-1"></i>Click to Spin</span>
+                      </div>
+                      <span class="spade-pip pip-bottom" aria-hidden="true">&spades;</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Right: Active Card Details, Controls & Flavor Selector -->
+                <div class="col-lg-7">
+                  <div class="small text-uppercase fw-bold text-accent mb-1" id="productCardCategory">
+                    Product Packaging &amp; Shelf Lineup
+                  </div>
+                  <h3 class="h3 fw-bold mb-2" id="productCardTitle">
+                    The Cocoa Boutique — Gourmet Dragee Collection Lineup
+                  </h3>
+                  <p class="text-muted-custom mb-3" id="productCardDesc">
+                    Complete 9+ flavor jar label family and marble studio shelf presentation designed for The Cocoa Boutique Gourmet Dragee Collection.
+                  </p>
+
+                  <div class="p-3 rounded-3 mb-4" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);">
+                    <div class="small text-uppercase text-muted-custom fw-bold mb-1">Deliverables</div>
+                    <div class="small fw-medium" id="productCardDeliverables">
+                      Jar Label Packaging System, Full Lineup Key Visual, E-Commerce Banner
+                    </div>
+                  </div>
+
+                  <div class="d-flex flex-wrap align-items-center gap-2 mb-4">
+                    <button type="button" id="prevProductCardBtn" class="btn btn-outline-soft btn-sm px-3 py-2">
+                      <i class="bi bi-chevron-left me-1"></i>Prev Card
+                    </button>
+                    <button type="button" id="nextProductCardBtn" class="btn btn-accent btn-sm px-4 py-2">
+                      <i class="bi bi-arrow-repeat me-1"></i>Spin Next Card
+                    </button>
+                    <button type="button" id="zoomProductCardBtn" class="btn btn-outline-soft btn-sm px-3 py-2">
+                      <i class="bi bi-arrows-fullscreen me-1"></i>See Full Size
+                    </button>
+                  </div>
+
+                  <div class="small text-muted-custom fw-semibold mb-2">Quick Jump (12 Designs):</div>
+                  <div class="d-flex flex-wrap gap-2" id="productFlavorPills"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Authored Book & Cover Design Card -->
+          <div class="col-md-6 col-lg-4 portfolio-item" data-category="graphic">
+            <article class="portfolio-card" tabindex="0" data-title="Emotionally Tired — Book Cover &amp; Authored Work by Mohit Malviya" data-category-label="Book Cover &amp; Editorial Design" data-service="Creative Poster / Key Art" data-image="assets/images/about/emotionally-tired-book.jpg" data-video="" data-description="Book written and designed by Mohit Malviya: 'Emotionally Tired — Why Modern Indian Homes Quietly Exhaust People'. Atmospheric cinematic typography, warm tungsten mood lighting, and print-ready editorial layout." data-deliverables="Print &amp; Kindle Book Cover, Editorial Typography, Author Branding">
+              <div class="portfolio-thumb poster-aspect">
+                <img decoding="async" src="assets/images/about/emotionally-tired-book.jpg" alt="Emotionally Tired book cover by Mohit Malviya" loading="lazy" />
+                <div class="portfolio-overlay">
+                  <span class="media-type-pill"><i class="bi bi-book-fill me-1 text-accent"></i>Book &amp; Cover</span>
+                  <span class="play-chip" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <h2 class="h5 fw-bold mb-1">Emotionally Tired (Book)</h2>
+                <p class="text-muted-custom small mb-0">Written &amp; visual cover direction by Mohit Malviya &mdash; Why Modern Indian Homes Quietly Exhaust People.</p>
+                <div class="portfolio-tags"><span class="tag-chip">Book Author</span><span class="tag-chip">Cover Art</span><span class="tag-chip">Editorial</span></div>
+              </div>
+            </article>
+          </div>
+          <!-- Creative Poster Card 1 -->
+          <div class="col-md-6 col-lg-4 portfolio-item" data-category="graphic">
+            <article class="portfolio-card" tabindex="0" data-title="Soundwave Live — Editorial Creative Poster" data-category-label="Creative Poster Design" data-service="Creative Poster / Key Art" data-image="assets/images/posters/poster-soundwave.jpg" data-video="" data-description="Bold neo-brutalist poster series created for a live audio &amp; podcast showcase, blending metallic 3D waveforms with vibrant contrast." data-deliverables="Print-Ready 300 DPI PDF, Instagram Story &amp; Feed Crops">
+              <div class="portfolio-thumb poster-aspect">
+                <img decoding="async" src="assets/images/posters/poster-soundwave.jpg" alt="Soundwave Live modern graphic poster artwork" loading="lazy" />
+                <div class="portfolio-overlay">
+                  <span class="media-type-pill"><i class="bi bi-palette-fill me-1 text-accent"></i>Creative Poster</span>
+                  <span class="play-chip" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <h2 class="h5 fw-bold mb-1">Soundwave Live Poster</h2>
+                <p class="text-muted-custom small mb-0">Swiss-inspired geometry and tactile chrome textures for music, podcast, and event branding.</p>
+                <div class="portfolio-tags"><span class="tag-chip">Key Art</span><span class="tag-chip">Print + Social</span><span class="tag-chip">Branding</span></div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Creative Poster Card 2 -->
+          <div class="col-md-6 col-lg-4 portfolio-item" data-category="graphic">
+            <article class="portfolio-card" tabindex="0" data-title="Midnight Frame — Film &amp; Event Poster" data-category-label="Creative Poster Design" data-service="Creative Poster / Key Art" data-image="assets/images/posters/poster-cinema.jpg" data-video="" data-description="High-fashion editorial poster design for independent film screenings, creator tours, and brand launches featuring dramatic spotlight geometry." data-deliverables="A3/A2 Print Poster, Digital Flyer, Social Teaser Banner">
+              <div class="portfolio-thumb poster-aspect">
+                <img decoding="async" src="assets/images/posters/poster-cinema.jpg" alt="Midnight Frame minimalist cinema poster design" loading="lazy" />
+                <div class="portfolio-overlay">
+                  <span class="media-type-pill"><i class="bi bi-palette-fill me-1 text-accent"></i>Creative Poster</span>
+                  <span class="play-chip" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <h2 class="h5 fw-bold mb-1">Midnight Frame Key Art</h2>
+                <p class="text-muted-custom small mb-0">Editorial spotlight direction and minimalist layout crafted for launches and showcases.</p>
+                <div class="portfolio-tags"><span class="tag-chip">Poster Art</span><span class="tag-chip">Editorial</span><span class="tag-chip">Campaign</span></div>
+              </div>
+            </article>
+          </div>
+          <!-- Behance Playable Video & Motion Showcase (9 Video Projects) -->
+          <div class="col-12 portfolio-item" data-category="podcast">
+            <div class="thumbnail-slider-card">
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-4">
+                <div>
+                  <span class="eyebrow-pill mb-2"><span class="eyebrow-dot"></span><span>Behance &bull; Playable Video Reels</span></span>
+                  <h2 class="h3 fw-bold mb-1">Video Editing, Reels &amp; Motion Ads (From Behance)</h2>
+                  <p class="text-muted-custom small mb-0">
+                    Click the card to spin through your 9 Behance video projects, or click <strong>Play Video</strong> to watch the embedded player.
+                  </p>
+                </div>
+                <span class="badge badge-apple-neutral px-3 py-2" id="behanceVideoDeckCounter">&spades; 1 / 9</span>
+              </div>
+
+              <div class="row align-items-center g-4 g-lg-5">
+                <div class="col-lg-6 d-flex justify-content-center">
+                  <div class="spade-deck-wrap spade-deck-wide">
+                    <div class="spade-deck-back back-3" aria-hidden="true"></div>
+                    <div class="spade-deck-back back-2" aria-hidden="true"></div>
+                    <div class="spade-deck-back back-1" aria-hidden="true"></div>
+
+                    <div
+                      id="behanceVideoSpadeCard"
+                      class="spade-card"
+                      tabindex="0"
+                      role="button"
+                      aria-label="Click to rotate card and view next Behance video project"
+                    >
+                      <span class="spade-pip pip-top" aria-hidden="true">&spades;</span>
+                      <img
+                        id="behanceVideoCardImg"
+                        src="https://mir-s3-cdn-cf.behance.net/projects/404/646aa8217536881.Y3JvcCwxMDgwLDg0NCwwLDUxNQ.jpg"
+                        alt="Freelance Video Editing Service"
+                        referrerpolicy="no-referrer"
+                      />
+                      <div class="spade-card-footer">
+                        <span class="media-type-pill" id="behanceVideoCardBadge">Video Edit</span>
+                        <span class="spade-click-hint"><i class="bi bi-arrow-repeat me-1"></i>Click to Spin</span>
+                      </div>
+                      <span class="spade-pip pip-bottom" aria-hidden="true">&spades;</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-6">
+                  <div class="small text-uppercase fw-bold text-accent mb-1" id="behanceVideoCardCategory">
+                    Video Editing &amp; Post-Production
+                  </div>
+                  <h3 class="h3 fw-bold mb-2" id="behanceVideoCardTitle">
+                    Freelance Video Editing Service
+                  </h3>
+                  <p class="text-muted-custom mb-3" id="behanceVideoCardDesc">
+                    Client video editing showcase uploaded to Behance with embedded Adobe Creative Cloud video playback.
+                  </p>
+
+                  <div class="p-3 rounded-3 mb-4" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);">
+                    <div class="small text-uppercase text-muted-custom fw-bold mb-1">Project Type</div>
+                    <div class="small fw-medium" id="behanceVideoCardDeliverables">
+                      Playable Video Embed &bull; Behance Case Study
+                    </div>
+                  </div>
+
+                  <div class="d-flex flex-wrap align-items-center gap-2 mb-4">
+                    <button type="button" id="prevBehanceVideoBtn" class="btn btn-outline-soft btn-sm px-3 py-2">
+                      <i class="bi bi-chevron-left me-1"></i>Prev Video
+                    </button>
+                    <button type="button" id="nextBehanceVideoBtn" class="btn btn-outline-soft btn-sm px-3 py-2">
+                      <i class="bi bi-arrow-repeat me-1"></i>Spin Next
+                    </button>
+                    <button type="button" id="zoomBehanceVideoBtn" class="btn btn-accent btn-sm px-4 py-2">
+                      <i class="bi bi-play-fill me-1"></i>Play Video
+                    </button>
+                  </div>
+
+                  <div class="small text-muted-custom fw-semibold mb-2">Quick Jump (9 Video Projects):</div>
+                  <div class="d-flex flex-wrap gap-2" id="behanceVideoPills"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Separate Section: Numerologist Video Editing Service (4 Fast Click-to-Play Reels) -->
+          <div class="col-12 portfolio-item" data-category="podcast">
+            <div class="thumbnail-slider-card">
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
+                <div>
+                  <span class="eyebrow-pill mb-2"><span class="eyebrow-dot"></span><span>Client Reel Series &bull; 9:16 Vertical Videos</span></span>
+                  <h2 class="h3 fw-bold mb-1">Numerologist Video Editing Service (4 Videos)</h2>
+                  <p class="text-muted-custom small mb-0">
+                    High-retention vertical Reels edited in Premiere Pro &amp; Photoshop. Click any reel below to load and play immediately.
+                  </p>
+                </div>
+                <a
+                  href="https://www.behance.net/gallery/244517397/Numerologist-Video-editing-Service"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline-soft btn-sm px-3 py-2 d-inline-flex align-items-center gap-2"
+                >
+                  <i class="bi bi-box-arrow-up-right"></i><span>Open on Behance</span>
+                </a>
+              </div>
+
+              <div class="row g-3">
+                <div class="col-6 col-lg-3">
+                  <div class="reel-card-wrap">
+                    <div class="reel-embed-frame">
+                      <button type="button" class="reel-facade" data-embed="https://www-ccv.adobe.io/v1/player/ccv/DLfop-Wd2h6/embed?api_key=behance1&bgcolor=%23191919" data-title="Numerologist Video Edit #1" aria-label="Load and play Numerologist Reel 1">
+                        <img src="https://mir-s3-cdn-cf.behance.net/projects/404/07f38b244517397.Y3JvcCw4MDgsNjMyLDAsMA.png" alt="Numerologist Reel 1 preview" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+                        <span class="reel-facade-overlay">
+                          <span class="reel-play-circle"><i class="bi bi-play-fill"></i></span>
+                          <span class="small fw-semibold text-white">Play Reel #1</span>
+                        </span>
+                      </button>
+                    </div>
+                    <div class="d-flex align-items-center justify-content-between mt-2 px-1">
+                      <span class="fw-bold small text-dark">Numerologist Reel #1</span>
+                      <button type="button" class="btn btn-sm btn-outline-soft py-0 px-2 numerologist-expand-btn" data-title="Numerologist Video Editing Service — Reel #1" data-embed="https://www-ccv.adobe.io/v1/player/ccv/DLfop-Wd2h6/embed?api_key=behance1&bgcolor=%23191919" aria-label="Expand Reel 1"><i class="bi bi-arrows-fullscreen"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                  <div class="reel-card-wrap">
+                    <div class="reel-embed-frame">
+                      <button type="button" class="reel-facade" data-embed="https://www-ccv.adobe.io/v1/player/ccv/5tSmk6YYn4z/embed?api_key=behance1&bgcolor=%23191919" data-title="Numerologist Video Edit #2" aria-label="Load and play Numerologist Reel 2">
+                        <img src="https://mir-s3-cdn-cf.behance.net/projects/404/07f38b244517397.Y3JvcCw4MDgsNjMyLDAsMA.png" alt="Numerologist Reel 2 preview" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+                        <span class="reel-facade-overlay">
+                          <span class="reel-play-circle"><i class="bi bi-play-fill"></i></span>
+                          <span class="small fw-semibold text-white">Play Reel #2</span>
+                        </span>
+                      </button>
+                    </div>
+                    <div class="d-flex align-items-center justify-content-between mt-2 px-1">
+                      <span class="fw-bold small text-dark">Numerologist Reel #2</span>
+                      <button type="button" class="btn btn-sm btn-outline-soft py-0 px-2 numerologist-expand-btn" data-title="Numerologist Video Editing Service — Reel #2" data-embed="https://www-ccv.adobe.io/v1/player/ccv/5tSmk6YYn4z/embed?api_key=behance1&bgcolor=%23191919" aria-label="Expand Reel 2"><i class="bi bi-arrows-fullscreen"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                  <div class="reel-card-wrap">
+                    <div class="reel-embed-frame">
+                      <button type="button" class="reel-facade" data-embed="https://www-ccv.adobe.io/v1/player/ccv/LsPuJn5EL6h/embed?api_key=behance1&bgcolor=%23191919" data-title="Numerologist Video Edit #3" aria-label="Load and play Numerologist Reel 3">
+                        <img src="https://mir-s3-cdn-cf.behance.net/projects/404/07f38b244517397.Y3JvcCw4MDgsNjMyLDAsMA.png" alt="Numerologist Reel 3 preview" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+                        <span class="reel-facade-overlay">
+                          <span class="reel-play-circle"><i class="bi bi-play-fill"></i></span>
+                          <span class="small fw-semibold text-white">Play Reel #3</span>
+                        </span>
+                      </button>
+                    </div>
+                    <div class="d-flex align-items-center justify-content-between mt-2 px-1">
+                      <span class="fw-bold small text-dark">Numerologist Reel #3</span>
+                      <button type="button" class="btn btn-sm btn-outline-soft py-0 px-2 numerologist-expand-btn" data-title="Numerologist Video Editing Service — Reel #3" data-embed="https://www-ccv.adobe.io/v1/player/ccv/LsPuJn5EL6h/embed?api_key=behance1&bgcolor=%23191919" aria-label="Expand Reel 3"><i class="bi bi-arrows-fullscreen"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                  <div class="reel-card-wrap">
+                    <div class="reel-embed-frame">
+                      <button type="button" class="reel-facade" data-embed="https://www-ccv.adobe.io/v1/player/ccv/NJ8uCxmyU9_/embed?api_key=behance1&bgcolor=%23191919" data-title="Numerologist Video Edit #4" aria-label="Load and play Numerologist Reel 4">
+                        <img src="https://mir-s3-cdn-cf.behance.net/projects/404/07f38b244517397.Y3JvcCw4MDgsNjMyLDAsMA.png" alt="Numerologist Reel 4 preview" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+                        <span class="reel-facade-overlay">
+                          <span class="reel-play-circle"><i class="bi bi-play-fill"></i></span>
+                          <span class="small fw-semibold text-white">Play Reel #4</span>
+                        </span>
+                      </button>
+                    </div>
+                    <div class="d-flex align-items-center justify-content-between mt-2 px-1">
+                      <span class="fw-bold small text-dark">Numerologist Reel #4</span>
+                      <button type="button" class="btn btn-sm btn-outline-soft py-0 px-2 numerologist-expand-btn" data-title="Numerologist Video Editing Service — Reel #4" data-embed="https://www-ccv.adobe.io/v1/player/ccv/NJ8uCxmyU9_/embed?api_key=behance1&bgcolor=%23191919" aria-label="Expand Reel 4"><i class="bi bi-arrows-fullscreen"></i></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Newspaper Advertisements Category (BJP Newspaper Advertisement — 3 Full Print Designs) -->
+          <div class="col-12 portfolio-item" data-category="newspaper">
+            <div class="thumbnail-slider-card">
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-4">
+                <div>
+                  <span class="eyebrow-pill mb-2"><span class="eyebrow-dot"></span><span>Print &amp; Editorial &bull; Newspaper Ads</span></span>
+                  <h2 class="h3 fw-bold mb-1">Newspaper Advertisements — Full-Page Print Campaigns</h2>
+                  <p class="text-muted-custom small mb-0">
+                    Click the card to spin through all 5 high-resolution newspaper print ad layouts from your Behance project.
+                  </p>
+                </div>
+                <span class="badge badge-apple-neutral px-3 py-2" id="newspaperDeckCounter">&spades; 1 / 5</span>
+              </div>
+
+              <div class="row align-items-center g-4 g-lg-5">
+                <div class="col-lg-5 d-flex justify-content-center">
+                  <div class="spade-deck-wrap">
+                    <div class="spade-deck-back back-3" aria-hidden="true"></div>
+                    <div class="spade-deck-back back-2" aria-hidden="true"></div>
+                    <div class="spade-deck-back back-1" aria-hidden="true"></div>
+
+                    <div
+                      id="newspaperSpadeCard"
+                      class="spade-card"
+                      tabindex="0"
+                      role="button"
+                      aria-label="Click to rotate card and view next newspaper advertisement"
+                    >
+                      <span class="spade-pip pip-top" aria-hidden="true">&spades;</span>
+                      <img
+                        id="newspaperCardImg"
+                        src="https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/3e3240253161467.6a61a8e82054a.jpg"
+                        alt="BJP Newspaper Advertisement — Print Layout 1"
+                        referrerpolicy="no-referrer"
+                        style="object-position: top;"
+                      />
+                      <div class="spade-card-footer">
+                        <span class="media-type-pill" id="newspaperCardBadge">Print Ad #1</span>
+                        <span class="spade-click-hint"><i class="bi bi-arrow-repeat me-1"></i>Click to Spin</span>
+                      </div>
+                      <span class="spade-pip pip-bottom" aria-hidden="true">&spades;</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-7">
+                  <div class="small text-uppercase fw-bold text-accent mb-1" id="newspaperCardCategory">
+                    Newspaper Print Advertisement
+                  </div>
+                  <h3 class="h3 fw-bold mb-2" id="newspaperCardTitle">
+                    BJP Newspaper Advertisement — Print Campaign Layout #1
+                  </h3>
+                  <p class="text-muted-custom mb-3" id="newspaperCardDesc">
+                    Full-page newspaper print advertisement featuring bold Hindi/English editorial typography, CMYK print hierarchy, and high-visibility campaign layout.
+                  </p>
+
+                  <div class="p-3 rounded-3 mb-4" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);">
+                    <div class="small text-uppercase text-muted-custom fw-bold mb-1">Deliverables</div>
+                    <div class="small fw-medium" id="newspaperCardDeliverables">
+                      Print-Ready Newspaper Layout &bull; CMYK Press Artwork &bull; Illustration &amp; Branding
+                    </div>
+                  </div>
+
+                  <div class="d-flex flex-wrap align-items-center gap-2 mb-4">
+                    <button type="button" id="prevNewspaperCardBtn" class="btn btn-outline-soft btn-sm px-3 py-2">
+                      <i class="bi bi-chevron-left me-1"></i>Prev Ad
+                    </button>
+                    <button type="button" id="nextNewspaperCardBtn" class="btn btn-accent btn-sm px-4 py-2">
+                      <i class="bi bi-arrow-repeat me-1"></i>Spin Next Ad
+                    </button>
+                    <button type="button" id="zoomNewspaperCardBtn" class="btn btn-outline-soft btn-sm px-3 py-2">
+                      <i class="bi bi-arrows-fullscreen me-1"></i>See Full Size
+                    </button>
+                  </div>
+
+                  <div class="small text-muted-custom fw-semibold mb-2">Quick Jump (5 Print Designs):</div>
+                  <div class="d-flex flex-wrap gap-2" id="newspaperFlavorPills"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Full Behance Archive (All 42 Public Projects, Paginated Compact Grid) -->
+          <div class="col-12 portfolio-item" data-category="graphic">
+            <div class="thumbnail-slider-card">
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
+                <div>
+                  <span class="eyebrow-pill mb-2"><span class="eyebrow-dot"></span><span>Behance Profile Sync &bull; mohitmalviya</span></span>
+                  <h2 class="h3 fw-bold mb-1">Complete Behance Portfolio (42 Public Projects)</h2>
+                  <p class="text-muted-custom small mb-0">
+                    All your public Behance images &amp; embedded videos, organized cleanly in 6-project pages. Click any project to preview or play.
+                  </p>
+                </div>
+                <a
+                  href="https://www.behance.net/mohitmalviya"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline-soft btn-sm px-3 py-2 d-inline-flex align-items-center gap-2"
+                >
+                  <i class="bi bi-box-arrow-up-right"></i><span>Open Behance Profile</span>
+                </a>
+              </div>
+
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
+                <div class="d-flex flex-wrap gap-2" id="behanceArchiveFilters">
+                  <button type="button" class="flavor-pill-btn active" data-bfilter="all">All (42)</button>
+                  <button type="button" class="flavor-pill-btn" data-bfilter="video">Videos &amp; Reels (9)</button>
+                  <button type="button" class="flavor-pill-btn" data-bfilter="branding">Branding &amp; Logos (9)</button>
+                  <button type="button" class="flavor-pill-btn" data-bfilter="campaign">Ads, Posters &amp; Packaging (24)</button>
+                </div>
+                <span class="badge badge-apple-neutral px-3 py-2" id="behancePageStatus">Page 1 of 7</span>
+              </div>
+
+              <div class="row g-3" id="behanceArchiveGrid"></div>
+
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-4 pt-2 border-top">
+                <button type="button" id="behancePrevPageBtn" class="btn btn-outline-soft btn-sm px-3 py-2">
+                  <i class="bi bi-chevron-left me-1"></i>Previous 6
+                </button>
+                <div class="small text-muted-custom" id="behanceRangeText">Showing 1&ndash;6 of 42 projects</div>
+                <button type="button" id="behanceNextPageBtn" class="btn btn-accent btn-sm px-4 py-2">
+                  Next 6<i class="bi bi-chevron-right ms-1"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Final CTA -->
+        <div class="contact-card text-center mt-5 py-5 px-4">
+          <div class="eyebrow-pill mb-3"><span class="eyebrow-dot"></span><span>Let&rsquo;s Work Together</span></div>
+          <h2 class="display-6 fw-bold mb-3">Have an Idea? Let&rsquo;s Make Something Great.</h2>
+          <p class="text-muted-custom mx-auto mb-4" style="max-width: 600px;">
+            Every great project starts with a conversation. Tell me what you&rsquo;re working on, and
+            let&rsquo;s create something that makes people stop, watch, and remember.
+          </p>
+          <a href="inquiry.html" class="btn btn-accent px-4">Start a Project</a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer-custom">
+      <div class="container">
+        <div class="row align-items-center gy-3">
+          <div class="col-md-5 text-center text-md-start">
+            <a href="index.html" class="footer-logo-badge text-decoration-none"><img src="assets/images/brand/ciar-logo-header.png" alt="CIAR Designs" class="footer-logo-img" /></a>
+            <span class="text-muted-custom small ms-2">&copy; <span id="currentYear"></span> &bull; Video, Thumbnails &amp; Posters</span>
+          </div>
+          <div class="col-md-7 d-flex flex-wrap justify-content-center justify-content-md-end gap-3 small">
+            <a href="portfolio.html" class="text-muted-custom text-decoration-none">Portfolio</a>
+            <a href="intro-video.html" class="text-muted-custom text-decoration-none">Intro Video</a>
+            <a href="about.html" class="text-muted-custom text-decoration-none">About Me</a>
+            <a href="services.html" class="text-muted-custom text-decoration-none">Services</a>
+            <a href="inquiry.html" class="text-muted-custom text-decoration-none">Inquiry</a>
+            <a href="mailto:ciardesigns1@gmail.com" class="text-muted-custom text-decoration-none">Email</a>
+            <a href="https://wa.me/917987749433" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none fw-semibold">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <a href="https://wa.me/917987749433?text=Hi%20CIAR%20Designs!%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Message on WhatsApp 7987749433">
+      <i class="bi bi-whatsapp fs-5"></i><span>Chat on WhatsApp</span>
+    </a>
+
+    <div class="modal fade" id="portfolioModal" tabindex="-1" aria-labelledby="portfolioModalTitle" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content modal-content-dark">
+          <div class="modal-header border-secondary-subtle">
+            <div>
+              <span class="badge badge-apple-neutral mb-1" id="modalCategory">Category</span>
+              <h4 class="modal-title fw-bold mb-0" id="portfolioModalTitle">Project Title</h4>
+            </div>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <div class="modal-preview-media mb-3" id="modalMediaContainer"></div>
+            <p class="text-muted-custom mb-3" id="modalDescription"></p>
+            <div class="p-3 rounded-3" style="background: var(--bg-surface); border: 1px solid var(--border-subtle);">
+              <div class="small text-uppercase text-muted-custom fw-bold mb-1">Deliverables Included</div>
+              <div class="small fw-medium" id="modalDeliverables"></div>
+            </div>
+          </div>
+          <div class="modal-footer border-secondary-subtle justify-content-between">
+            <a href="https://wa.me/917987749433?text=Hi%20CIAR%20Designs!%20I%20liked%20a%20project%20on%20your%20portfolio%20and%20want%20something%20similar." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm px-3 py-2">
+              <i class="bi bi-whatsapp me-1"></i>Ask on WhatsApp
+            </a>
+            <div class="d-flex flex-wrap gap-2">
+              <a id="modalBehanceLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline-soft btn-sm px-3 py-2 d-none">
+                <i class="bi bi-box-arrow-up-right me-1"></i>View on Behance
+              </a>
+              <button type="button" id="modalRequestSimilarBtn" class="btn btn-accent btn-sm px-4 py-2">Request Similar Project</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script defer src="js/main.js"></script>
+  </body>
+</html>
